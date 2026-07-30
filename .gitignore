@@ -1,0 +1,63 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# Project local config
+# =========================
+config/config.local.yml
+config/logging.local.yml
+.env
+
+# =========================
+# Outputs / Results
+# =========================
+outputs/*
+!outputs/.gitkeep
+!outputs/README.md
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Test artifacts
+# =========================
+.pytest_cache/
+coverage.xml
+htmlcov/
+
+# =========================
+# Packaging / temp
+# =========================
+*.zip
+*.tar.gz
+.tmp/

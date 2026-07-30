@@ -1,0 +1,41 @@
+thingsboard:
+  base_url: "https://iot.energesis.es"
+  username: "script_test@energesis.es"
+  password: "5woxyPJxnRUoNr"
+  timeout_seconds: 60
+  verify_tls: true
+
+devices:
+  names:
+    - "GTNode_30EDA0CBB5DC"
+    - "GTNode_48CA433DE208"
+  names_file: null
+  allow_ids: false
+
+export:
+  output_dir: "outputs"
+  format: "csv_long"          # csv_long | csv_wide | json | xlsx
+  timezone: "UTC"
+  filename_prefix: "export"
+  include_device_metadata: true
+
+telemetry:
+  keys_mode: "auto"           # auto | fixed
+  keys_fixed: []
+  one_request_per_key: true
+
+  segment_strategy: "auto"    # auto | fixed
+  segment_fixed: "1d"         # usado si fixed
+
+  expected_sampling_seconds: 60
+  max_points_per_request: 5000
+  safety_factor: 0.9
+
+  aggregation:
+    enabled: false
+    interval: "5m"
+    method: "AVG"
+
+logging:
+  level: "INFO"
+  file: "outputs/export.log"
